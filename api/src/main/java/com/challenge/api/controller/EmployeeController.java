@@ -54,7 +54,10 @@ public class EmployeeController {
     @PostMapping
     public Employee createEmployee(@RequestBody EmployeeImpl employee) {
         // Note: We accept EmployeeImpl (concrete) but return Employee (interface)
-        if (employee == null || employee.getFirstName() == null || employee.getLastName() == null || employee.getEmail() == null) {
+        if (employee == null
+                || employee.getFirstName() == null
+                || employee.getLastName() == null
+                || employee.getEmail() == null) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Invalid employee data");
         }
         return employeeService.createEmployee(employee);
