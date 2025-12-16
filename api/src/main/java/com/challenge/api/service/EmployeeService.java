@@ -1,4 +1,4 @@
-package main.java.com.challenge.api.service;
+package com.challenge.api.service;
 
 import com.challenge.api.model.Employee;
 import com.challenge.api.model.EmployeeImpl;
